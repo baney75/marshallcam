@@ -1,6 +1,6 @@
 # MarshallCam
 
-Self-hosted two-way video intercom: a TV kiosk at home so you can see and talk to dogs or family from your phone.
+Self-hosted two-way video intercom for households and pet owners: run a reboot-safe Mac mini TV kiosk at home and call in from any phone browser over LiveKit. [Quick start](#quick-start-macos-kiosk) · [Architecture](docs/ARCHITECTURE.md)
 
 <p align="center">
   <img src="docs/marshall.jpg" width="360" alt="Marshall Baney, a harlequin Great Dane, resting on a couch">
