@@ -1,6 +1,13 @@
 # MarshallCam
 
-Self-hosted two-way video intercom for households and pet owners: run a reboot-safe Mac mini TV kiosk at home and call in from any phone browser over LiveKit. [Quick start](#quick-start-macos-kiosk) · [Architecture](docs/ARCHITECTURE.md)
+Consumer home and pet cameras rely on cloud subscriptions, third-party accounts, and apps that drop out after a reboot. MarshallCam is a self-hosted two-way video intercom that turns a Mac mini and HDMI TV into a reboot-safe home kiosk you can call from any phone browser.
+
+| | |
+| --- | --- |
+| **Get started** | **[Quick start (macOS kiosk)](#quick-start-macos-kiosk)** · [Architecture](docs/ARCHITECTURE.md) |
+| **Architecture** | Node 20 + TypeScript server, LiveKit WebRTC media, Safari kiosk Web App (`localhost`), phone PWA, HMAC-SHA256 signed tokens with persistent revocation, and reboot-safe macOS LaunchAgents |
+| **Verification** | 5 automated test suites (**40 test cases** across auth, config, env, server integration, scripts, and client logic) + full TypeScript typecheck (`npm test && npm run typecheck`) |
+| **Quick start** | `git clone https://github.com/baney75/marshallcam.git && cd marshallcam && ./scripts/macos/install.sh --pin 123456` |
 
 <p align="center">
   <img src="docs/marshall.jpg" width="360" alt="Marshall Baney, a harlequin Great Dane, resting on a couch">
